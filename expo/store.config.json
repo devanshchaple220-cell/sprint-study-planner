@@ -1,0 +1,36 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "StudySprint: Study Tracker",
+        "subtitle": "Log Sessions, Track Progress",
+        "description": "See where your study time really goes.\n\nStudySprint is a simple tracker for the hours you put in. Log each session with the subject, the minutes you studied and how confident you feel, then watch the picture build up.\n\nSee your progress your way. Browse by subject, spot your weakest topics at a glance, or look at your week day by day.\n\nSet a weekly target and keep yourself on track. Every session can be reviewed or deleted whenever you like.\n\nNo account needed for the tracker. Your sessions are saved on your phone. Sign in only if you want to make AI study plans and quizzes.\n\nStart your first sprint today and find out which subjects need your attention next.",
+        "keywords": [
+          "revision",
+          "exam",
+          "homework",
+          "student",
+          "habit",
+          "timer",
+          "focus",
+          "planner",
+          "quiz",
+          "goals",
+          "confidence",
+          "minutes"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "StudySprint: Study Tracker",
+        "shortDescription": "Log study sessions, track confidence by subject and hit your weekly target.",
+        "fullDescription": "StudySprint is a study tracker that shows where your time goes and which subjects need more work.\n\nAfter each session, log the subject, the minutes you studied and how confident you feel. The app turns those entries into a clear picture of your progress, so you can plan your revision with real information instead of guesswork.\n\nHow you can review your progress:\n- Browse your sessions by subject\n- See your weakest subjects highlighted\n- Look at your week day by day\n- Open any entry to review it or delete it\n\nSet a weekly target and keep your study habit steady. The goal sits in the settings, and your totals show how close you are.\n\nThe tracker needs no account, and the sessions you log stay saved on your phone. If you want extra help, you can sign in to make AI study plans and quizzes for practice. Signing in is optional and only needed for those features.\n\nYou stay in control of your data. You can delete individual sessions at any time, and you can delete your account from the settings. A privacy page is available inside the app.\n\nWhether you are preparing for exams, keeping up with homework or building a better routine, this tracker gives you a simple way to measure effort and confidence side by side. Download it, log your first session and start your next sprint."
+      }
+    }
+  }
+}
